@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>St Lawrence Primary School</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+    }
+
+    header {
+      background: #1e3a8a;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background: #0f172a;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+      display: block;
+    }
+
+    nav a:hover {
+      background: #334155;
+    }
+
+    section {
+      padding: 40px;
+      display: none;
+    }
+
+    section.active {
+      display: block;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+    }
+
+    footer {
+      background: #1e3a8a;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    h2 {
+      color: #1e3a8a;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>ST. LAWRENCE PRIMARY SCHOOL.</h1>
+  <p>Education is the key to success.</p>
+</header>
+
+<nav>
+  <a href="#" onclick="showPage('home')">Home</a>
+  <a href="#" onclick="showPage('about')">About</a>
+  <a href="#" onclick="showPage('academics')">Academics</a>
+  <a href="#" onclick="showPage('admissions')">Admissions</a>
+  <a href="#" onclick="showPage('contact')">Contact</a>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="active container">
+  <h2>Welcome</h2>
+  <p>Welcome to St Lawrence Primary School. We provide a strong foundation in education, discipline, and character building.</p>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="container">
+  <h2>About Us</h2>
+  <p>St Lawrence Primary School is dedicated to nurturing young minds through quality education, sports, and moral values.</p>
+</section>
+
+<!-- ACADEMICS -->
+<section id="academics" class="container">
+  <h2>Academics</h2>
+  <ul>
+    <li>Mathematics</li>
+    <li>English Language</li>
+    <li>Science</li>
+    <li>Social Studies</li>
+    <li>Computer Studies</li>
+  </ul>
+</section>
+
+<!-- ADMISSIONS -->
+<section id="admissions" class="container">
+  <h2>Admissions</h2>
+  <p>Admissions are open for all classes from Primary One to Primary Seven.</p>
+  <p>Visit the school office for registration details.</p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="container">
+  <h2>Contact Us</h2>
+  <p>📍 Location: Uganda</p>
+  <p>📞 Phone: +256 700 000 000</p>
+  <p>📧 Email: info@stlawrenceprimary.ac.ug</p>
+</section>
+
+<footer>
+  <p>&copy; 2026 St Lawrence Primary School. All Rights Reserved.</p>
+</footer>
+
+<script>
+  function showPage(pageId) {
+    let sections = document.querySelectorAll("section");
+    sections.forEach(sec => sec.classList.remove("active"));
+    document.getElementById(pageId).classList.add("active");
+  }
+</script>
+
+</body>
+</html>
